@@ -57,38 +57,32 @@ Data/
 
 ## How to Run the Project
 
-### 1️ Clone the repository
-```bash
-git clone https://github.com/<Parthiv-a>/Task-5-Data-Science.git
-cd Task-5-Data-Science
+
 
 pip install -r requirements.txt
 
 
-2️ Create and activate a virtual environment
+1 Create and activate a virtual environment
 ```bash
 python3 -m venv venv
 source venv/bin/activate   # Mac/Linux
 venv\Scripts\activate      # Windows
 
-3️ Install dependencies
-```bash
+2 Install dependencies
 pip install -r requirements.txt
 
-4️ Run preprocessing
-```bash
+3 Run preprocessing
 python src/preprocess.py
 
-5️ Run feature engineering
-```bash
+4 Run feature engineering
+
 python src/feature_engineering.py
 
-6️ Train the models
-```bash
+5 Train the models
+
 python src/train_model.py
 
-7️ Run predictions
-```bash
+6 Run predictions
 python src/predict.py
 
 ##Conclusion
