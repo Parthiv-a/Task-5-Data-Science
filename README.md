@@ -9,6 +9,14 @@ The workflow includes:
 3. Model Selection and Training  
 4. Model Evaluation and Comparison  
 5. Prediction on New Complaints  
+You can download it externally from the official source:
+
+- [Consumer Complaints Dataset](https://www.consumerfinance.gov/data-research/consumer-complaints/search/)
+
+### After downloading
+Place the downloaded files in your project folder as follows:
+
+
 
 ##  Project Structure
 
@@ -57,9 +65,6 @@ Data/
 
 ## How to Run the Project
 
-
-
-pip install -r requirements.txt
 
 
 1 Create and activate a virtual environment
